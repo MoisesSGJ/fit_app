@@ -1,56 +1,58 @@
-# Welcome to your Expo app 👋
+# FitPro — Gestão de Treinos e Alunos
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**FitPro** é um aplicativo multiplataforma desenvolvido para profissionais de Educação Física e seus alunos. Seu objetivo é facilitar a prescrição, o acompanhamento e o gerenciamento de treinos, aproximando professores e alunos por meio de uma plataforma simples, intuitiva e eficiente.
 
-## Get started
+## Sobre o projeto
 
-1. Install dependencies
+O FitPro permite que personal trainers gerenciem seus alunos, desenvolvam programas de treinamento personalizados e acompanhem a execução dos exercícios.
 
-   ```bash
-   npm install
-   ```
+Os alunos podem acessar seus treinos pelo aplicativo, registrar as cargas utilizadas, informar as repetições realizadas e acompanhar seus períodos de descanso.
 
-2. Start the app
+A proposta é oferecer uma ferramenta prática para organizar a rotina de treinamento e acompanhar a evolução dos alunos.
 
-   ```bash
-   npx expo start
-   ```
+## Funcionalidades
 
-In the output, you'll find options to open the app in a
+### Professor
+- Cadastro e gerenciamento de alunos.
+- Vinculação de alunos por código de convite.
+- Criação de treinos personalizados.
+- Seleção de exercícios por grupo muscular.
+- Definição de séries, repetições e intervalos de descanso.
+- Adição de instruções e informações importantes sobre os exercícios.
+- Acompanhamento do desempenho dos alunos.
+- Consulta ao histórico de treinamento.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Aluno
+- Acesso aos treinos prescritos pelo professor.
+- Visualização dos exercícios e suas instruções.
+- Registro de repetições realizadas em cada série.
+- Registro das cargas utilizadas.
+- Marcação de séries concluídas.
+- Cronômetro automático de descanso entre as séries.
+- Acompanhamento do histórico de treinamento.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Tecnologias utilizadas
 
-## Get a fresh project
+- **React Native** — Desenvolvimento multiplataforma.
+- **Expo** — Ambiente de desenvolvimento.
+- **TypeScript** — Tipagem e segurança do código.
+- **Expo Router** — Navegação entre telas.
+- **Supabase** — Banco de dados, autenticação e gerenciamento das informações.
 
-When you're ready, run:
+## Plataformas
 
-```bash
-npm run reset-project
-```
+- Android
+- iOS
+- Web (em desenvolvimento e conforme compatibilidade das funcionalidades).
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Objetivo
 
-### Other setup steps
+Desenvolver uma solução digital acessível para profissionais de Educação Física, proporcionando melhor organização dos treinamentos, acompanhamento individualizado e registro da evolução dos alunos.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Status do projeto
 
-## Learn more
+Em desenvolvimento.
 
-To learn more about developing your project with Expo, look at the following resources:
+Novas funcionalidades, melhorias de interface e ferramentas de acompanhamento serão implementadas continuamente.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
